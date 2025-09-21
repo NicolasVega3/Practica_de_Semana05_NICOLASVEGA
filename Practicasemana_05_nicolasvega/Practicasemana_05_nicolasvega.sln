@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Practicasemana_05_nicolasvega", "Practicasemana_05_nicolasvega.csproj", "{E8437857-E3EB-4B9C-AF3F-3103F43A3E9B}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "Practica_semana05_nicolasvega_python", "..\Practica_semana05_nicolasvega_python\Practica_semana05_nicolasvega_python.pyproj", "{F411D310-46D2-4C04-9303-6164CB13075D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E8437857-E3EB-4B9C-AF3F-3103F43A3E9B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E8437857-E3EB-4B9C-AF3F-3103F43A3E9B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E8437857-E3EB-4B9C-AF3F-3103F43A3E9B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E8437857-E3EB-4B9C-AF3F-3103F43A3E9B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F411D310-46D2-4C04-9303-6164CB13075D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F411D310-46D2-4C04-9303-6164CB13075D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5E5ED069-0F45-4D27-BF26-D719AD7DD9CB}
+	EndGlobalSection
+EndGlobal

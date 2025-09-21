@@ -1,0 +1,8 @@
+C:\Users\USUARIO\Desktop\Practica_semana05_NICOLAS_VEGA\Practicasemana_05_nicolasvega\bin\Debug\Practicasemana_05_nicolasvega.exe.config
+C:\Users\USUARIO\Desktop\Practica_semana05_NICOLAS_VEGA\Practicasemana_05_nicolasvega\bin\Debug\Practicasemana_05_nicolasvega.exe
+C:\Users\USUARIO\Desktop\Practica_semana05_NICOLAS_VEGA\Practicasemana_05_nicolasvega\bin\Debug\Practicasemana_05_nicolasvega.pdb
+C:\Users\USUARIO\Desktop\Practica_semana05_NICOLAS_VEGA\Practicasemana_05_nicolasvega\obj\Debug\Practicasemana_05_nicolasvega.csproj.AssemblyReference.cache
+C:\Users\USUARIO\Desktop\Practica_semana05_NICOLAS_VEGA\Practicasemana_05_nicolasvega\obj\Debug\Practicasemana_05_nicolasvega.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Desktop\Practica_semana05_NICOLAS_VEGA\Practicasemana_05_nicolasvega\obj\Debug\Practicasemana_05_nicolasvega.exe
+C:\Users\USUARIO\Desktop\Practica_semana05_NICOLAS_VEGA\Practicasemana_05_nicolasvega\obj\Debug\Practicasemana_05_nicolasvega.pdb
+C:\Users\USUARIO\Desktop\Practica_semana05_NICOLAS_VEGA\Practicasemana_05_nicolasvega\obj\Debug\Practicasemana_05_nicolasvega.exe.config
